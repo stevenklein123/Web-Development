@@ -7,52 +7,23 @@ body{
 
 .main-content{
     display: flex;
+    background-color: hsla(195, 24%, 70%, 0.455);
     display: inline-block;
-    border: 1px solid black;
-    padding: 10px;
-    margin: 40px;
-    border-radius: 13px;
-    background-color: hsla(243, 15%, 48%, 0.718);
-    width: 350px;
-    height: auto;
-    box-shadow: 1px 5px 10px 3px;
-}
-
-input{
-    margin: 10px;
     padding: 15px;
+    margin: 10px;
+    box-shadow: 1px 4px 15px 3px;
 }
 
-#btnAdd{
+#count{
+    font-size: 30px;
+    color: blue;
+}
+
+button{
+    color:whitesmoke;
+    background-color: gray;
     padding: 10px;
-    margin-left: 5px;
-    color: rgb(10, 134, 183);
-    background-color: rgb(247, 247, 247);
-    width: 75px;
-}
-
-#btnAdd:hover{
-    transition: 1s;
-    color: black;
-    background-color: orange;
-    cursor: pointer;
-}
-
-li{
-    color: white;
-    padding-top: 5px;
-}
-
-#task{
-    margin-left: 25px;
-    margin-top: 10px;
-}
-
-#message-error{
-    margin-top: 3px;
-    color: red;
-    position: absolute;
-    right: 550px;
-    top: 110px;
-    font-size: 15px;
+    margin: 5px;
+    width: 70px;
+    height: 40px;
 }

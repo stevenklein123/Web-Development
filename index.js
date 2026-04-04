@@ -1,48 +1,20 @@
-const input = document.querySelector("#input");
-const btnAdd = document.querySelector("#btnAdd");
-const list = document.querySelector("#list");
+let count = 0;
 
-function addTask(){
-    const li = document.createElement("li");
-    li.textContent = input.value;
-
-    if(input.value === ""){
-        const message = document.createElement("h3");
-        message.innerHTML = "Invalid please try again";
-        message.id = "message-error"
-        document.body.append(message);
-        return;
-    }
-
-    const deleteBtn = document.createElement("button");
-    deleteBtn.textContent = "Delete";
-    deleteBtn.style.marginLeft = "15px";
-    deleteBtn.addEventListener('click',() => deleteTask(li));
-
-    const updateBtn = document.createElement("button");
-    updateBtn.textContent = "Update";
-    updateBtn.style.marginLeft = "15px";
-    updateBtn.addEventListener("click" , ()=> updateTask(li));
-
-
-    list.append(li);
-    li.append(deleteBtn);
-    li.append(updateBtn);
-
-    input.value = "";
-
+function updatedCount(){
+    document.getElementById("count").innerHTML = count;
 }
 
-function deleteTask(Task){
-    Task.remove();
+function addCount(){
+    count++;
+    updatedCount();
 }
 
-function updateTask(task){
-    const newTxt = prompt("Enter new text");
-
-    if(newTxt && newTxt.trim() !== ""){
-        task.firstChild.textContent = newTxt;
-    }
+function differenceCount(){
+    count--;
+    updatedCount();
 }
 
-btnAdd.addEventListener('click', addTask);
+function resetFunc(){
+    count = 0;
+    updatedCount();
+}
