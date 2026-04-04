@@ -3,19 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Todo list</title>
+    <title>Number Guessing</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="main-content">
-        <h2>Counter</h2>
-        <p id="count">0</p>
-        <button onclick="addCount()" id="addC">+</button>
-        <button onclick="differenceCount()" id="difC">-</button>
-        <button onclick="resetFunc()">Reset</button>
-    </div>
     
+    <div class="main-content">
+        <h2>Guessing Number</h2>
+        <p id="lives">Lives: 3</p>
+        <p id="resultAnswer">Hello</p>
+        <input type="text" placeholder="Enter Guess Number:" id="guessInput">
+        <button id="guessBtn">Guess</button>
+    </div>
 </body>
-<script src="index.js"></script>
+    <script src="index.js"></script>
 </html>

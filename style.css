@@ -1,29 +1,71 @@
-body{
+
+* {
     box-sizing: border-box;
-    margin: 0%;
+    margin: 0;
     padding: 0;
-    background-color: hsla(0, 22%, 91%, 0.44);
+    font-family: Arial, sans-serif; 
 }
 
-.main-content{
-    display: flex;
-    background-color: hsla(195, 24%, 70%, 0.455);
-    display: inline-block;
-    padding: 15px;
-    margin: 10px;
-    box-shadow: 1px 4px 15px 3px;
+body {
+    background-color: #f0f2f5; 
+    display: flex;            
+    justify-content: center;
+    align-items: center;
+    height: 100vh;             
 }
 
-#count{
-    font-size: 30px;
-    color: blue;
+.main-content {
+    background-color: #fff;  
+    padding: 30px 40px;   
+    border-radius: 15px;       
+    box-shadow: 0 10px 25px rgba(0,0,0.1,0.1); 
+    text-align: center;        
+    width: 350px;
 }
 
-button{
-    color:whitesmoke;
-    background-color: gray;
+/* Heading */
+.main-content h2 {
+    margin-bottom: 15px;       
+    color: #333;               
+}
+
+/* Result Text */
+#resultAnswer {
+    margin-bottom: 20px;       
+    font-size: 16px;           
+    min-height: 24px;          
+    color: #555;     
+}
+
+/* Input Field */
+#guessInput {
     padding: 10px;
-    margin: 5px;
-    width: 70px;
-    height: 40px;
+    width: 70%;                
+    border-radius: 8px;        
+    border: 1px solid #ccc;    
+    font-size: 16px;           
+    outline: none;             
+    transition: border 0.3s;   
+}
+
+#guessInput:focus {            
+    border-color: #007bff;    
+}
+
+/* Button */
+#guessBtn {
+    margin-top: 10px;
+    padding: 10px 20px;       
+    margin-left: 10px;        
+    border: none;             
+    border-radius: 8px;       
+    background-color: #007bff; 
+    color: #fff;              
+    font-size: 16px;          
+    cursor: pointer;          
+    transition: background-color 0.3s; 
+}
+
+#guessBtn:hover {              
+    background-color: #0056b3; 
 }
