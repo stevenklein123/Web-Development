@@ -3,18 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Number Guessing</title>
+    <title>But Who But Who pick!</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
     <div class="main-content">
-        <h2>Guessing Number</h2>
-        <p id="lives">Lives: 3</p>
-        <p id="resultAnswer">Hello</p>
-        <input type="text" placeholder="Enter Guess Number:" id="guessInput">
-        <button id="guessBtn">Guess</button>
+
+            <div class="score-container">
+                <p id="scoreHuman">score</p>
+                <p id="scoreComputer">score</p>
+            </div>
+
+            <div class="choosing-cointaer">
+                <p id="humChoose">You Choose:</p>
+                <p id="comChoose">Computer Choose:</p>
+            </div>
+
+        <button id="rock">Rock</button>
+        <button id="paper">Paper</button>
+        <button id="scissors">Scissors</button>
+
+        <p class="result">Result : </p>
     </div>
+
 </body>
     <script src="index.js"></script>
 </html>
