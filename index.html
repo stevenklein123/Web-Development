@@ -3,15 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clock</title>
+    <title>Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <div class="clockTime">
-        <p>Time</p>
-        <p id="clockTime">00:00:00</p>
+
+    <div class="calculator-content">
+        <input type="text" id="num1" placeholder="Enter number one :">
+        <input type="text" id="num2" placeholder="Enter number two :">
+        
+        <div class="buttons-grid">
+            <button id="addB">+</button>
+            <button id="minusB">-</button>
+            <button id="divideB">/</button>
+            <button id="timesB">*</button>
+        </div>
+
+        <p class="result">Result: </p>
     </div>
+
 </body>
 
 <script src="index.js"></script>
