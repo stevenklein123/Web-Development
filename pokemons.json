@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Pikachu",
+    "type": ["Electric"],
+    "level": 25,
+    "moves": ["Thunder Shock", "Quick Attack"]
+  },
+  {
+    "name": "Charmander",
+    "type": ["Fire"],
+    "level": 20,
+    "moves": ["Scratch", "Ember", "Flamethrower"]
+  },
+  {
+    "name": "Squirtle",
+    "type": ["Water"],
+    "level": 18,
+    "moves": ["Tackle", "Water Gun", "Bite"]
+  }
+]
